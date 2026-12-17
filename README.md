@@ -169,7 +169,7 @@ src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=gul
 </div>
 
 ---
-# 🐍 Contribution Snake
+# 🐍 Contribution Snake:
 
 <div align="center">
 
